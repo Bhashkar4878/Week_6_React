@@ -6,6 +6,10 @@ function Navbar(){
             <Link to="/" className="logo">
                 Movie Search
             </Link>
+            <div className="nav-links">
+                <Link to="/">Home</Link>
+                <Link to="/favorites">Favourites</Link>
+            </div>
         </nav>
     )
 }
